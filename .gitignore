@@ -1,0 +1,6 @@
+# Ignore everything by default...
+/*
+
+# ...except the deployable websites folder (and this file)
+!.gitignore
+!websites/
